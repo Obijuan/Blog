@@ -6,7 +6,7 @@ My Blog, using a static web page (In Spanish)
 Para ver el blog en local ejecutar:
 
 ```
-zola server
+zola serve
 ```
 
 Para publicar basta con crear las entradas en ficheros markdown y 
