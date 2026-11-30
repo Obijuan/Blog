@@ -29,6 +29,8 @@ Por aquel entonces utilicé el **simulador físico** ODE y me hice mis propios p
 [Vídeo en Youtube](https://www.youtube.com/watch?v=_3IfJaMWs_o)
 
 
+Todo lo que generé está publicado bajo una **licencia libre**, para que cualquiera lo pueda estudiar, replicar o mejorar: documentación, planos mecánicos, resultados científicos...
+
 Me encataría sacar tiempo para repetir estos resultados utilizando herramientas modernas, casi 20 años depués. Como por ejemplo con el simulador Mujoco, y entrenamiento de redes neuronales. Lo dejo apuntado en mi TO-DO
 
 
